@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 2</title>
+</head>
+<body>
+    <h1 id="home">Quick break</h1>
+    <pre>  <a href="#home">Home</a>   <a href="#menu">Menu</a>    <a href="#purchase">Purchase</a>    <a href="#address">Address</a>  <a href="#contacts">Contacts</a>   </pre><br>
+   
+<h1>Our Recommended:</h1> 
+    <h2>Idomie</h2>
+   <h3> Customer Rating:5/5 </h3>
+<br>
+
+<h2>Kunafa</h2>
+<h3>Customer Rating:4.5/5</h3>
+<br>
+
+<h2>Basbosa</h2>
+<h3>Customer Rating:4/5</h3>
+<br>
+<h2>Coffee</h2>
+<h3>Customer Rating:5/5</h3>
+
+<br>
+<br>
+
+<h1 id="menu">Menu:</h1>
+<dl>
+    <dt>Indomie</dt><br>
+    <dt>Kunafa</dt><br>
+    <dt>Balah El Sham</dt><br>
+    <dt>Cake</dt><br>
+    <dt>Tea</dt><br>
+    <dt>Coffee</dt><br>
+    <dt>Espresso</dt><br>
+    <dt>Fresh Jucie</dt><br>
+</dl>
+<br>
+<br>
+<h2>Some Snaks</h2>
+
+<table border="3" width="700" hight="270">
+<tr>
+    <pre></pre><th>Look</th>    <th>Chocolate</th>   <th>Nuts</th>   <th>Vanilla</th>   </pre>
+</tr>
+<tr>
+<td>Best seller</td>
+<td>Choco Nut Bits</td>
+<td>Almond Crunch Cookies</td>
+<td>Vanilla Crunch Treats</td>
+</tr>
+
+<tr>
+    <td>New addition</td>
+    <td>Chocolate Cookies</td>
+    <td>Pecan Delights</td>
+    <td>Vanilla Cookies</td>
+</tr>
+</table>
+<br>
+<br>
+<hr>
+
+<h1 id="purchase">To buy from the website enter this info:</h1>
+
+<form>
+<label for="Full Name:">Full Name:</label><br>
+<input type="text" name="username" id="username" placeholder=""><br>
+<br>
+<label for="Email">Email:</label><br>
+<input type="email" name="email" id="email" placeholder=""><br>
+<br>
+<label for="Number">Phone Number:</label><br>
+<input type="text" name="number" id="number" placeholder="010"><br>
+<br>
+<label for="Date">Date of purchase process:</label><br>
+<input type="date" name="date" id="date" placeholder="">
+
+
+</form>
+
+
+<h1 id="address">Visit Us!</h1>
+
+<ul>
+<li>Kafr eldawar Branch</li>
+<li>Nasr City Branch</li>
+<li>Mohandessin Branch</li>
+<li>6<small>t</small>h Branch</li>
+<li>Maadi Branch</li>
+</ul>
+
+<br>
+<br>
+<br>
+<br>
+<h1 id="contacts">Contact Us!</h1>
+<br>
+<p><b>Phon/Whatsapp:01*********</b></p>
+<p><b>Telephone: 15684</b></p>
+<form action="press">
+<b><label for="Write something">Write something:</label></b><br>
+<textarea name="message" id="message" rows="4" cols="40"> </textarea><br>
+<br>
+
+<b><label for="rating">Rate our servics:</label></b><br>
+<select name="rating" id="rating">
+<option value=""><b>-- Choose --</b></option>
+<option value="1">⭐⭐⭐⭐⭐</option>
+<option value="2">⭐⭐⭐⭐</option>
+<option value="3">⭐⭐⭐</option>
+<option value="4">⭐⭐</option>
+<option value="5">⭐</option>
+</select>
+</form>
+
+<br>
+<br>
+<hr>
+<strong>Project Development Team | Copyright 2025</strong>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<div>
+</body>
+</html>
